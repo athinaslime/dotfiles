@@ -1,3 +1,6 @@
 hl.config({
-  input = {}
+  input = {
+  	repeat_rate = 35,
+  	repeat_delay = 300
+  }
 })
