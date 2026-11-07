@@ -1,3 +1,4 @@
+require("landmodules.animation")
 require("landmodules.autostart")
 require("landmodules.bind")
 require("landmodules.enviroment-variable")
