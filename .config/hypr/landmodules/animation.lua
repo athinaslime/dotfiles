@@ -6,3 +6,4 @@ hl.animation({leaf = "windows", enabled = true, speed = 4.95, bezier = "springy"
 hl.animation({leaf = "workspaces", enabled = true, speed = 2.15, bezier = "easeOutQuint", style = "slide"})
 
 hl.animation({leaf = "layers", enabled = true, speed = 2.00, bezier = "easeOutQuint", style = "popin 90%"})
+hl.animation({leaf = "layersOut", enabled = true, speed = 0.1, bezier = "linear"})
