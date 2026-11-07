@@ -4,3 +4,5 @@ hl.curve("linear", {type = "bezier", points = {{0, 0}, {1, 1}}})
 
 hl.animation({leaf = "windows", enabled = true, speed = 4.95, bezier = "springy", style = "slide"})
 hl.animation({leaf = "workspaces", enabled = true, speed = 2.15, bezier = "easeOutQuint", style = "slide"})
+
+hl.animation({leaf = "layers", enabled = true, speed = 2.00, bezier = "easeOutQuint", style = "popin 90%"})
