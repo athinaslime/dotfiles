@@ -22,6 +22,18 @@ hl.window_rule({
   suppress_event = "maximize"
 })
 
+hl.window_rule({
+  name = "picture-in-picture",
+  match = {
+    title = "Picture-in-Picture"
+  },
+
+  float = true,
+  pin = true,
+  keep_aspect_ratio = true,
+  border_size = 0
+})
+
 for i = 1, 5 do
   hl.workspace_rule({
     workspace = i,
