@@ -34,6 +34,15 @@ hl.window_rule({
   border_size = 0
 })
 
+hl.layer_rule({
+  name = "slurp-no-anim",
+  match = {
+    namespace = "selection"
+  },
+
+  no_anim = true
+})
+
 for i = 1, 5 do
   hl.workspace_rule({
     workspace = i,
