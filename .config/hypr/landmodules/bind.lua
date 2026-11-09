@@ -31,3 +31,9 @@ end
 
 local screenshotScript = os.getenv("HOME") .. "/.scripts/screenshot.sh"
 hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd(screenshotScript .. " --region"))
+hl.bind(mainMod .. " + SHIFT + M", function()
+    local mon = hl.get_active_monitor()
+    if mon then
+        hl.exec_cmd(screenshotScript .. " --monitor " .. mon.name)
+    end
+end)
