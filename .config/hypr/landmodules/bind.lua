@@ -37,3 +37,4 @@ hl.bind(mainMod .. " + SHIFT + M", function()
         hl.exec_cmd(screenshotScript .. " --monitor " .. monitor.name)
     end
 end)
+hl.bind(mainMod .. " + SHIFT + F", hl.dsp.exec_cmd(screenshotScript .. " --full"))

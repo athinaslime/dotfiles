@@ -1,6 +1,6 @@
 #!/bin/bash
 
-USAGE_MESSAGE="usage: $0 [--region | --monitor]"
+USAGE_MESSAGE="usage: $0 [--region | --monitor | --full]"
 
 case "$1" in
   --region)
@@ -10,6 +10,10 @@ case "$1" in
 
   --monitor)
     grim -o "$2" - | wl-copy
+  ;;
+
+  --full)
+    grim - | wl-copy
   ;;
 
   *)
