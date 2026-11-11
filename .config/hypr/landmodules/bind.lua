@@ -38,3 +38,7 @@ hl.bind(mainMod .. " + SHIFT + M", function()
     end
 end)
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.exec_cmd(screenshotScript .. " --full"))
+
+local ccAudioControlScript = os.getenv("HOME") .. "/.scripts/cc-audio-control.sh"
+hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd(ccAudioControlScript .. " --up"))
+hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd(ccAudioControlScript .. " --down"))
