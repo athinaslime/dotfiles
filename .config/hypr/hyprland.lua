@@ -6,4 +6,5 @@ require("landmodules.enviroment-variable")
 require("landmodules.general")
 require("landmodules.input")
 require("landmodules.monitor")
-require("landmodules.rule")
+
+require("landmodules.rule.window")
