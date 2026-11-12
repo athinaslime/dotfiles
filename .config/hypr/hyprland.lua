@@ -9,3 +9,4 @@ require("landmodules.monitor")
 
 require("landmodules.rule.layer")
 require("landmodules.rule.window")
+require("landmodules.rule.workspace")
