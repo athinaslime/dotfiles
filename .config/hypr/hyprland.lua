@@ -7,4 +7,5 @@ require("landmodules.general")
 require("landmodules.input")
 require("landmodules.monitor")
 
+require("landmodules.rule.layer")
 require("landmodules.rule.window")
