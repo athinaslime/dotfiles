@@ -43,6 +43,15 @@ hl.layer_rule({
   no_anim = true
 })
 
+hl.window_rule({
+  name = "center-floating",
+  match = {
+    float = true
+  },
+
+  center = true,
+})
+
 for i = 1, 5 do
   hl.workspace_rule({
     workspace = i,
