@@ -1,4 +1,6 @@
 {
-    "colorscheme": "transparent",
-    "mkparents": true
+  "colorscheme": "transparent",
+  "mkparents": true,
+  "tabstospaces": true,
+  "tabsize": 2
 }
