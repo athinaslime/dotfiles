@@ -32,12 +32,3 @@ hl.window_rule({
   keep_aspect_ratio = true,
   border_size = 0
 })
-
-hl.window_rule({
-  name = "center-floating",
-  match = {
-    float = true
-  },
-
-  center = true,
-})
