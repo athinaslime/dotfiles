@@ -32,3 +32,17 @@ hl.window_rule({
   keep_aspect_ratio = true,
   border_size = 0
 })
+
+local classes_to_hide = {
+  "Bitwarden",
+}
+local pattern = "^(" .. table.concat(classes_to_hide, "|") .. ")$"
+
+hl.window_rule({
+  name = "hide-from-screenshare",
+  match = {
+    class = pattern
+  },
+
+  no_screen_share = true
+})
