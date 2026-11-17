@@ -22,3 +22,8 @@ desc = "Archive selected files (compression level)"
 on   = [ "c", "a", "u" ]
 run  = "plugin compress -phl"
 desc = "Archive selected files (password+header+level)"
+
+[[mgr.prepend_keymap]]
+on   = "o"
+run  = '''shell 'kitten @ launch --type=tab --cwd="%d" micro "%h"' --orphan'''
+desc = "Open in micro (new kitty tab)"
