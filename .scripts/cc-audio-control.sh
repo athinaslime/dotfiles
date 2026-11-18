@@ -4,6 +4,7 @@ USAGE_MESSAGE="usage: $0 [--enable | --up | --down]"
 CACHE_DIRECTORY="${XDG_RUNTIME_DIR:-/tmp}"
 CACHE_FILE="$CACHE_DIRECTORY/cc-audio-loopback-module-id"
 VOLUME_STEP=5
+NODE_NAME="Capture-Card-Loopback"
 
 case "$1" in
   --enable)
@@ -15,7 +16,9 @@ case "$1" in
       exit 1
     fi
 
-    module_id=$(pactl load-module module-loopback) || {
+    module_id=$(pactl load-module module-loopback \
+      source_output_properties="node.name=$NODE_NAME media.name=$NODE_NAME" \
+      sink_input_properties="node.name=$NODE_NAME media.name=$NODE_NAME") || {
       echo "failed to load module-loopback." >&2
       exit 1
     }
