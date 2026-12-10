@@ -30,14 +30,14 @@ for i = 1, 10 do
 end
 
 local screenshotScript = os.getenv("HOME") .. "/.scripts/screenshot.sh"
-hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd(screenshotScript .. " --region"))
+hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd("hyprscreenshot"))
 hl.bind(mainMod .. " + SHIFT + M", function()
     local monitor = hl.get_active_monitor()
     if monitor then
-        hl.exec_cmd(screenshotScript .. " --monitor " .. monitor.name)
+        hl.exec_cmd("hyprscreenshot --monitor " .. monitor.name)
     end
 end)
-hl.bind(mainMod .. " + SHIFT + F", hl.dsp.exec_cmd(screenshotScript .. " --full"))
+hl.bind(mainMod .. " + SHIFT + F", hl.dsp.exec_cmd("hyprscreenshot --all"))
 
 local ccAudioControlScript = os.getenv("HOME") .. "/.scripts/cc-audio-control.sh"
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd(ccAudioControlScript .. " --up"))
