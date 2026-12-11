@@ -29,7 +29,6 @@ for i = 1, 10 do
   hl.bind(mainMod .. " + SHIFT + " .. key, hl.dsp.window.move({workspace = i}))
 end
 
-local screenshotScript = os.getenv("HOME") .. "/.scripts/screenshot.sh"
 hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd("hyprscreenshot"))
 hl.bind(mainMod .. " + SHIFT + M", function()
     local monitor = hl.get_active_monitor()
