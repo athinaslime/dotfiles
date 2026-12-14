@@ -1,5 +1,6 @@
 require("landmodules.rule.workspace")
 
+require("landmodules.autostart")
 require("landmodules.bind")
 require("landmodules.enviroment-variable")
 require("landmodules.input")
