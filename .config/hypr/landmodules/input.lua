@@ -3,6 +3,6 @@ hl.config({
     repeat_rate = 35,
     repeat_delay = 300,
 
-    accel_profile = flat
+    accel_profile = "flat"
   }
 })
