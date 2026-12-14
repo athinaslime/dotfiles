@@ -1,3 +1,4 @@
+require("landmodules.rule.window")
 require("landmodules.rule.workspace")
 
 require("landmodules.autostart")
