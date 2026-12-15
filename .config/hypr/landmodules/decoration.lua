@@ -1,3 +1,6 @@
 hl.config({
-  decoration = {}
+  decoration = {
+    rounding = 7,
+    rounding_power = 2
+  }
 })
