@@ -36,10 +36,10 @@ for i = 1, 10 do
 end
 
 hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd("hyprscreenshot"))
-hl.bind(mainMod .. " + SHIFT + F", hl.dsp.exec_cmd("hyprscreenshot --all"))
+hl.bind(mainMod .. " + SHIFT + F", hl.dsp.exec_cmd("hyprscreenshot --all --action copy"))
 hl.bind(mainMod .. " + SHIFT + M", function()
     local monitor = hl.get_active_monitor()
     if monitor then
-        hl.exec_cmd("hyprscreenshot --monitor " .. monitor.name)
+        hl.exec_cmd("hyprscreenshot --monitor " .. monitor.name .. " --action copy")
     end
 end)
