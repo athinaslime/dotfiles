@@ -1,3 +1,9 @@
+hl.config({
+  binds = {
+    drag_center_window = false
+  }
+})
+
 local mainMod = "SUPER"
 
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd("kitty"))
