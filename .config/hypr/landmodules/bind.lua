@@ -35,7 +35,9 @@ for i = 1, 10 do
   hl.bind(mainMod .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
 end
 
-hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd("hyprscreenshot"))
+hl.bind(mainMod .. " + SHIFT + R", function()
+  hl.exec_cmd("pkill -x hyprscreenshot || hyprscreenshot")
+end)
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.exec_cmd("hyprscreenshot --all --action copy"))
 hl.bind(mainMod .. " + SHIFT + M", function()
     local monitor = hl.get_active_monitor()
