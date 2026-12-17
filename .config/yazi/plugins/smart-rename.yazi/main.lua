@@ -74,7 +74,15 @@ return {
     else
       local target = parent .. "/" .. value
 
-      if hovered.is_dir and value == hovered.name then
+      if hovered.is_dir then
+        if value ~= hovered.name and run("test", "-e", target) then
+          return ya.notify {
+            title = "smart-rename",
+            content = "Target already exists",
+            timeout = 5,
+            level = "error",
+          }
+        end
         if not run("rmdir", "--", hovered.path) then
           return ya.notify {
             title = "smart-rename",
@@ -83,7 +91,7 @@ return {
             level = "error",
           }
         end
-        if not run("touch", "--", hovered.path) then
+        if not run("touch", "--", target) then
           return ya.notify {
             title = "smart-rename",
             content = "Could not create file",
