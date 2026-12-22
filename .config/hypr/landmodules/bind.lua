@@ -45,3 +45,7 @@ hl.bind(mainMod .. " + SHIFT + M", function()
         hl.exec_cmd("hyprscreenshot --monitor " .. monitor.name .. " --action copy")
     end
 end)
+
+local captureId = "$(pw-cli info capture-card-loopback | awk '/id:/ { print $2; exit }')"
+hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume -l 1 " .. captureId .. " 5%+"))
+hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("wpctl set-volume " .. captureId .. " 5%-"))
