@@ -2,3 +2,8 @@
 on = "r"
 run = "plugin smart-rename"
 desc = "Rename (trailing / makes a folder)"
+
+[[input.prepend_keymap]]
+on = "<Esc>"
+run = "close"
+desc = "Cancel input"
